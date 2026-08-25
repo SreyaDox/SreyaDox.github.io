@@ -21,9 +21,14 @@ about eight topics at once.
 What we did
 -----------
 
-Findability was a design constraint, not a post-publication activity,
-and it was built in partnership with marketing rather than handed to
-them afterward.
+Findability is written into our content standards. The search decisions
+live in the DITA templates and the authoring guidance, so a writer
+following the standard produces findable content by default, rather
+than working toward traffic targets handed to the team by marketing
+after the fact. I authored the content design and modular structure
+guidance the Architecture Center runs on, developed with marketing and
+aimed at organic search traffic. The property carries over 1 million
+page views a year across 680 live publications.
 
 **Structure that produces addressable content.** The DITA templates for
 reference architectures and solution playbooks are modular. Each
@@ -33,11 +38,26 @@ addressable topics. That means a search engine has something specific
 to rank for a specific query, and a reader lands on the piece that
 answers their question rather than on a document containing it.
 
+**Aliases and titles authored for search.** The publication alias sets
+the slug at the end of that basepath. We treat it as a search decision
+and write it deliberately, not as a byproduct of whatever the file is
+named. Titles follow the SEO conventions in the same standard. The
+title and the URL are the two lines a reader sees in a search result
+before deciding whether to click, so neither is left to inherit its
+wording from somewhere else.
+
 **Metadata used deliberately.** DITA's ``<shortdesc>``, wrapped in
 ``<abstract>``, is what summarizes each publication to the search
 engine. Writing that element well is search work: it is the summary
 that gets surfaced, and it is authored as part of the topic rather
 than bolted on as a meta tag afterward.
+
+**The diagram placed where search can see it.** Each publication puts
+its architecture diagram high in the content, which is what gets the
+image into the search result preview. That raises impressions and
+click-throughs, and it lets a reader see the shape of the architecture
+before clicking, so the people who arrive are the ones who wanted this
+architecture.
 
 **Coordinated amplification.** Marketing stakeholders led timed PR
 announcements linking to the published content, reinforced by LinkedIn
