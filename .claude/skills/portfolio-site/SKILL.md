@@ -100,11 +100,15 @@ linking the public analog. Cross-reference other case studies with
 
 ## Voice
 
-First person, plain register, and the same rules as her resumes: one idea
-per sentence, concrete nouns over abstractions, no marketing vocabulary
-("leveraging", "spanning", "high-value"), and no em-dashes in prose.
-Prefer stating what she did and letting the reader draw the conclusion.
-The strongest lines on this site are the plainest — "The AI accelerates
+**The shared rules live in the user-level `writing-voice` skill.** Read it
+before writing: first person, plain register, one idea per sentence,
+concrete nouns, no marketing vocabulary, no em-dashes in prose, and the
+AI-writing patterns audited out of her work in August 2026.
+
+Local to this site: **sentence case for subheadings** (the blog uses Title
+Case; do not carry that here). Prefer stating what she did and letting the
+reader draw the conclusion. The strongest lines on this site are the
+plainest — "The AI accelerates
 the mechanical steps; the diagrams, the editorial judgment, and the final
 authoring are mine."
 
