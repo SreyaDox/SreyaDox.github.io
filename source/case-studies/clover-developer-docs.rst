@@ -40,7 +40,7 @@ diagrammed it in Lucidchart so the team had a shared picture, and
 rewrote the documentation against verified behavior rather than against
 the previous documentation.
 
-The subject matter is genuinely intricate, which is why the drift
+The subject matter is intricate, which is why the drift
 mattered so much. App billing ran two models at once. Metered billing
 charged in arrears against logged merchant events, and subscription
 billing charged in advance against a monthly price with proration. On

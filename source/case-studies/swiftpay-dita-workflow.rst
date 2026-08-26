@@ -2,7 +2,7 @@ SwiftPay DITA Conversion Workflow (AI Workflow Design)
 ======================================================
 
 **Artifact:** `github.com/SreyaDox/swiftpay-dita-workflow
-<https://github.com/SreyaDox/swiftpay-dita-workflow>`_ — a public,
+<https://github.com/SreyaDox/swiftpay-dita-workflow>`_, a public,
 runnable AI workflow, companion to my three-part AI Workflow Design
 blog series:
 
@@ -17,7 +17,7 @@ The problem
 -----------
 
 Documentation teams receive source content from product managers,
-engineers, and support teams in whatever format those teams work in —
+engineers, and support teams in whatever format those teams work in:
 Word documents, Confluence pages, JIRA tickets. Converting it into
 well-structured DITA topics is repetitive, judgment-heavy work: classify
 the topic type, restructure the content, validate the markup, catch
@@ -51,7 +51,7 @@ Why it matters
 
 My production DITA automation work at Oracle is internal and cannot be
 shown. This repo is the public demonstration of the same
-workflow-design approach — and it is runnable: clone it, open Claude
+workflow-design approach, and it is runnable. Clone it, open Claude
 Code, and convert a sample document yourself. The design principles come
 from instructional design as much as engineering: clear objectives,
 minimal scaffolding, iterative refinement against real examples.

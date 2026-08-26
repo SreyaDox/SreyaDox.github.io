@@ -16,7 +16,7 @@ diagrams said exactly what the design does.
 Why it matters
 --------------
 
-Network topology diagrams fail quietly — a wrong boundary or a missing
+Network topology diagrams fail quietly. A wrong boundary or a missing
 path misleads the reader without looking wrong. A piece where every
 diagram survived SME review is the cleanest evidence I can offer of
 diagramming craft applied to infrastructure content.

@@ -2,7 +2,7 @@ DITA and Retrieval: An Open Question I'm Working On
 =====================================================
 
 This page is research in progress rather than finished work. I am
-keeping it public because the question is genuinely unresolved and I
+keeping it public because the question is unresolved and I
 would rather be corrected than quietly wrong.
 
 The question

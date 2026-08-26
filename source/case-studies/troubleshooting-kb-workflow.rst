@@ -4,9 +4,9 @@ Troubleshooting Knowledge Workflow (Oracle, internal)
 .. note::
 
    This workflow is internal to Oracle, so there is no public artifact
-   to link. It is described here because the design — one semantic
-   structure serving human readers, external LLMs, and an internal bot
-   — is central to how I approach content. Its public analog is the
+   to link. It is described here because the design, one semantic
+   structure serving human readers, external LLMs, and an internal bot,
+   is central to how I approach content. Its public analog is the
    :doc:`SwiftPay DITA workflow <swiftpay-dita-workflow>`.
 
 The problem
@@ -39,7 +39,7 @@ Why it matters
 
 Retrieval quality is a markup problem before it is a model problem.
 When the cause and the fix live in explicitly labeled elements, a bot
-does not have to guess which sentence is the solution — and the same
+does not have to guess which sentence is the solution, and the same
 structure that helps the machine also helps the human skimming for the
 remedy. This is the dual-interface principle in practice: don't write
 content twice for two audiences; structure it once so both can use it.

@@ -17,7 +17,7 @@ How each piece is produced
   conventions I apply by hand. It is in testing now, and I expect to
   keep iterating on it as I find where it holds up and where it
   doesn't.
-- **Review:** I take the SME content and review it twice — manually,
+- **Review:** I take the SME content and review it twice: manually,
   and through the AI workflow, which connects the diagram to the
   content to find gaps between what the architecture shows and what
   the text says.

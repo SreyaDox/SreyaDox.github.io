@@ -20,5 +20,5 @@ Why it matters
 AI-agent architectures are new enough that diagramming conventions are
 still forming. Documenting this solution meant getting fluent in the
 MCP and agent-orchestration concepts quickly enough to represent them
-accurately — the same fast domain ramp-up that documentation work has
+accurately, the same fast domain ramp-up that documentation work has
 always demanded, applied to the newest domain there is.

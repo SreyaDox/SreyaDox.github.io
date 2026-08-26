@@ -34,4 +34,4 @@ Why it matters
 
 This is the project that best shows how I work without a mandate: find
 the gap, synthesize scattered expertise, apply editorial judgment about
-what makes the cut, and ship a public artifact a community actually uses.
+what makes the cut, and ship a public artifact a community uses.

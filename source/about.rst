@@ -148,7 +148,7 @@ I started by generating each DITA topic manually with Codex and Cline,
 adding product and service name references (conkeyrefs) one at a time.
 From there I expanded into skills with progressive disclosure and a more
 mature workflow. When I needed to scale, I built in tests and
-validations. And I learned throughout from a genuinely smart technical
+validations. And I learned throughout from a smart technical
 writing community solving the same problems I was.
 
 That progression, manual first, then minimal instructions, then

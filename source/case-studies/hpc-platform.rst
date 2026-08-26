@@ -20,5 +20,5 @@ Why it matters
 Documentation standards only work if contributors adopt them. This piece
 shows the unglamorous middle of that: meeting experts where they are
 (a rough sketch), teaching the standard while producing the artifact,
-and extending the standard itself — new icons through the brand team —
-when the content outgrows it.
+and extending the standard itself, with new icons through the brand
+team, when the content outgrows it.
