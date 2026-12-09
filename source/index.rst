@@ -31,7 +31,6 @@ and clearly labeled as such, with its public analogs linked.
    :caption: Developer and product documentation
 
    case-studies/clover-developer-docs
-   case-studies/oci-vision
 
 .. toctree::
    :maxdepth: 1
