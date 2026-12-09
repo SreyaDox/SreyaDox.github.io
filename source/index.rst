@@ -44,6 +44,7 @@ and clearly labeled as such, with its public analogs linked.
    case-studies/figma-drawio-converter
    case-studies/oracle-solutions
    case-studies/cyber-resilience
+   case-studies/llm-deployment-amd
    case-studies/findability-seo-aeo
 
 .. note::
