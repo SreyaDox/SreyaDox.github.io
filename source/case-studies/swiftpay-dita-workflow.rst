@@ -3,7 +3,7 @@ SwiftPay DITA Conversion Workflow (AI Workflow Design)
 
 **Artifact:** `github.com/SreyaDox/swiftpay-dita-workflow
 <https://github.com/SreyaDox/swiftpay-dita-workflow>`_, a public,
-runnable AI workflow, companion to my three-part AI Workflow Design
+runnable AI workflow, companion to my AI Workflow Design
 blog series:
 
 1. `Building AI Workflows and Minimalism
@@ -12,6 +12,8 @@ blog series:
    <https://sreyad.medium.com/designing-an-ai-workflows-repo-14e746e068dd>`_
 3. `Testing an AI Workflow's Reliability
    <https://sreyad.medium.com/testing-an-ai-workflows-reliability-9c9584a19cb0>`_
+4. `Vision of a Self-Onboarding Workflow
+   <https://sreyad.medium.com/vision-of-a-self-onboarding-workflow-94e4cdb4d45f>`_
 
 The problem
 -----------
