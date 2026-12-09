@@ -30,6 +30,11 @@ guidance the Architecture Center runs on, developed with marketing and
 aimed at organic search traffic. The property carries over 1 million
 page views a year across 680 live publications.
 
+I led content strategy for the Architecture Center team, including
+partnering with presales, sales, and SME partner teams so that the value
+of documentation and its contribution to sales revenue is part of the
+strategy. The strategy for my AI authoring workflow evolved from it.
+
 **Structure that produces addressable content.** The DITA templates for
 reference architectures and solution playbooks are modular. Each
 content piece publishes to its own URL under a common basepath, so a
@@ -68,7 +73,9 @@ because a campaign could point at exactly the relevant topic.
 using Adobe Analytics and Oracle Analytics Cloud to evaluate
 performance, map friction points in content journeys, and publish
 dashboards that connect content to adoption, sales enablement, and
-revenue. Findability is a claim you can check, so I check it.
+revenue. I use traffic and other analytics data to make decisions and to
+help SMEs and partners prioritize how to structure content for SEO and
+user benefit. Findability is a claim you can check, so I check it.
 
 From SEO to AEO
 ---------------

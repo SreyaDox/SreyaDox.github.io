@@ -3,10 +3,10 @@ About Me
 
 I am a technical writer and content strategist with 25+ years of
 experience. I work at Oracle as a Lead Principal Technical Writer, where
-I document OCI services including Big Data, PostgreSQL, and
-Marketplace, publish
-cross-product reference architectures and solution content for the
-Architecture Center, and build AI-assisted authoring workflows.
+I document OCI services, including multicloud database partnerships,
+Big Data, PostgreSQL, and Marketplace, lead content strategy for the
+Architecture Center team, publish cross-product reference architectures
+and solution content, and build AI-assisted authoring workflows.
 
 Where I started
 ---------------

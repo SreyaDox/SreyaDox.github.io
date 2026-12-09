@@ -4,8 +4,9 @@ Sreya Dutta
 I am a technical writer and documentation systems builder with 25+ years
 across enterprise documentation, curriculum development, and developer
 content. I currently work at Oracle, where I write and diagram
-cross-product cloud solution content for the Oracle Architecture Center
-and build AI-assisted authoring workflows.
+cross-product cloud solution content for the Oracle Architecture Center,
+lead content strategy for the Architecture Center team, and build
+AI-assisted authoring workflows.
 
 This site is a curated portfolio of my work. Everything public is
 linked and verifiable: Oracle Architecture Center solutions list me as
@@ -42,6 +43,7 @@ and clearly labeled as such, with its public analogs linked.
    case-studies/fusion-apps-hands-on
    case-studies/figma-drawio-converter
    case-studies/oracle-solutions
+   case-studies/cyber-resilience
    case-studies/findability-seo-aeo
 
 .. note::
