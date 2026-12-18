@@ -1,12 +1,9 @@
-DITA and Retrieval: An Open Question I'm Working On
+Does DITA content output enable better retrieval?
 =====================================================
 
 This page is research in progress rather than finished work. I am
 keeping it public because the question is unresolved and I
 would rather be corrected than quietly wrong.
-
-The question
-------------
 
 Most content reaching an LLM today is Markdown, or HTML converted to
 Markdown. That format carries almost no semantics: ``**Save**`` means
@@ -16,20 +13,11 @@ encoding exactly those distinctions, and the `DITA specification
 defines a typed vocabulary for them: concepts, tasks, and references
 at the topic level, and inside a task, elements that separate a
 prerequisite from a step from a result, or a UI control from a command
-from a variable.
+from a variable. 
 
-So the question I keep coming back to: **does that explicit markup
-measurably improve retrieval, or does it stop mattering once the
-content is embedded?**
+For a model to retrieve content and act on it, explicit markup can lower the inference cost, and potentially execute agenting actions based on it. However, if the publishing process eliminate this markup, then the potential benefit of DITA for agents is lost. In contrast can agents directly accesss the source DITA content with all the markups and use that? I don't know yet but I'm curious.
 
-Not rhetorically. I think the honest answer right now is "partly, and
-it depends where in the pipeline you look."
-
-Why DITA is an interesting test case
-------------------------------------
-
-Four properties look relevant to retrieval, and they are properties of
-the authoring discipline rather than of any tool:
+These properties seem relevant to retrieval:
 
 - **Topics are chunked at authored boundaries.** A DITA topic is
   self-contained by design, so the chunk boundary was decided by
@@ -38,7 +26,7 @@ the authoring discipline rather than of any tool:
   reference architectures and solution playbooks are chunked at the
   page level, each page maps to a concept or task topic in DITA, and so
   the retrieval chunk and the authored topic are the same boundary. No
-  splitter runs over it afterward.
+  splitter runs over it afterward. We designed this for SEO but I think it will also support AEO.
 - **``<shortdesc>`` is a summary written for the topic.** It behaves
   like a precision anchor: retrieval can select on it before the model
   reads the body.
@@ -59,17 +47,14 @@ Michael Iantosca argues the strong form of this in `DITA = Context!
 <https://medium.com/@nc_mike/dita-context-ee2b24797a28>`_: that context
 is "structured meaning, governed classification, explicit
 relationships, and computable knowledge," and that vector chunking
-"discards structure, breaks semantic boundaries." His `piece on
+"discards structure, breaks semantic boundaries." His `post on
 deterministic and agentic architectures
 <https://medium.com/@nc_mike/deterministic-and-agentic-ai-architectures-for-technical-documentation-3fb2956a1334>`_
 extends it into an enterprise architecture built on semantic markup,
 knowledge graphs, and validation.
 
-Three arrivals at the same answer
-----------------------------------
-
-None of this originated with DITA, and the timeline is the part I find
-most persuasive.
+Timlines of SCORM, DITA and relevance to AI Agents
+----------------------------------------
 
 `SCORM 1.0 <https://scorm.com/scorm-explained/business-of-scorm/scorm-versions/>`_
 was published in 2000 by Advanced Distributed Learning, a US Department
@@ -86,25 +71,20 @@ describing how topics assemble into a deliverable. DITA 1.0 became an
 OASIS standard in June 2005.
 
 Different sponsor, different audience, different failure being
-prevented. Within about twelve months both produced the same three
-things: a self-contained unit of content, metadata describing what that
+prevented. Within about twelve months both standards produced similar outcomes: a self-contained unit (chunk) of content, metadata describing what that
 unit is, and a separate assembly file that composes units without
 modifying them.
 
-Neither invented content typing. That traces to Robert Horn, who
-developed `Information Mapping
+Robert Horn defined information types from
+research on how people gather different kinds of knowledge: `Information Mapping
 <https://en.wikipedia.org/wiki/Structured_writing>`_ between 1963 and
-1965 and published it in 1967, deriving his information types from
-research on how people take in different kinds of knowledge.
+1965 and published it in 1967, .
 
-So the sequence is: information types defined in the 1960s from
+Information types were defined in the 1960s from
 studying human comprehension, two unrelated communities independently
-building modular self-contained chunks around 2000, and retrieval
-engineering now finding that topic-aligned chunks outperform fixed-size
-splitting. Three arrivals at the same answer across nearly sixty years,
-by people who were not talking to each other. When separate fields
-converge like that, the structure probably belongs to the problem
-rather than to any one solution.
+building modular self-contained chunks around 2000. Retrieval
+engineering now finds that topic-aligned chunks outperform fixed-size
+splitting. Multiple roads by different people not with the same group over nearly sixty years led to similar findings.
 
 What the evidence supports, and what it doesn't
 -----------------------------------------------
@@ -121,11 +101,11 @@ both land there. `Ontology-grounded retrieval
 and `GraphRAG <https://microsoft.github.io/graphrag/get_started/>`_ go
 further, anchoring retrieval in declared relationships instead of
 statistical similarity, which is close to what a DITA relationship
-table already is. And `metadata is increasingly treated as the semantic
+table already is. `Metadata is increasingly treated as the semantic
 layer AI actually interacts with
 <https://www.firstsanfranciscopartners.com/blog/metadata-is-the-new-gold-standard-for-ai/>`_.
 
-The honest counterweight is that the model does not see the XML. The
+The counterweight is that the model does not see the XML. The
 Content Wrangler puts it directly: `AI may not need XML in the prompt
 window, but it still needs structured content
 <https://www.thecontentwrangler.com/p/ai-may-not-need-xml-in-the-prompt>`_.
@@ -134,20 +114,6 @@ selected, and related, not as tags in the context window. Which means
 the benefit is real but indirect, and it can be replicated by any
 format with the same discipline applied. DITA is the most mature
 implementation of that discipline, not the only possible one.
-
-Where I think it gets interesting: execution
----------------------------------------------
-
-Retrieval is only half of it. An agent that has retrieved the right
-procedure still has to act on it, and there the distinctions matter
-again in a way that summarization does not smooth over. Knowing which
-token is a button to click, which is a literal command to run, and
-which is a placeholder the reader must substitute is the difference
-between executing a procedure and guessing at it. Bolded prose does not
-encode that. Typed markup does.
-
-This is the part I have not seen tested properly, and it is what I most
-want to find out.
 
 Adjacent work worth watching
 -----------------------------
