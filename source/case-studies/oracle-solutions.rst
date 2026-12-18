@@ -17,7 +17,7 @@ demonstrates the same design openly.
    video-knowledge-agents
    network-topology
 
-How each piece is produced
+How I create this content
 --------------------------
 
 - **Diagrams:** I create architecture diagrams using an AI skill i built in Figma and finish it by hand. 
