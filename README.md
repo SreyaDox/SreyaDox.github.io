@@ -1,4 +1,4 @@
-# sreyadox.github.io
+# Sreya's career portfolio
 
 My career portfolio: case studies of public work I've published, with
 links and on-page verification for each.
