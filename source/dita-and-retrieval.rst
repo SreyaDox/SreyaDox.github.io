@@ -1,9 +1,7 @@
 Does DITA content output enable better retrieval?
 =====================================================
 
-This page is research in progress rather than finished work. I am
-keeping it public because the question is unresolved and I
-would rather be corrected than quietly wrong.
+This page is my in progress research because the question is unresolved.
 
 Most content reaching an LLM today is Markdown, or HTML converted to
 Markdown. That format carries almost no semantics: ``**Save**`` means
