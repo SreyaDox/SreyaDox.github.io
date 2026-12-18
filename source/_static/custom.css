@@ -1,0 +1,33 @@
+/* Palette and type borrowed from bloominggardenadventures.com.
+   Furo exposes these as CSS variables; the theme options in conf.py
+   set the colors, and this file only adds the fonts and a few details. */
+
+body {
+  --font-stack: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-stack--headings: "Playfair Display", Georgia, serif;
+}
+
+h1, h2, h3 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  color: var(--color-brand-primary);
+}
+
+/* Soft sage rule under section headings, like the garden site's borders. */
+article h2 {
+  border-bottom: 1px solid var(--color-background-border);
+  padding-bottom: 0.3em;
+}
+
+.sidebar-brand-text {
+  font-family: var(--font-stack--headings);
+  color: var(--color-brand-primary);
+}
+
+.admonition {
+  border-radius: 8px;
+  box-shadow: 0 4px 20px -8px rgba(35, 92, 69, 0.15);
+}

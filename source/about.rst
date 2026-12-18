@@ -170,3 +170,14 @@ everything is embedded? Retrieval quality looks like a markup problem
 before it is a model problem, and I would like to know how far that
 holds. I am :doc:`working through the research on it here
 <dita-and-retrieval>`.
+
+Outside of work
+---------------
+
+I garden, and I run `Blooming Garden Adventures
+<https://bloominggardenadventures.com/>`_, a site of common gardening
+questions about vegetables and fruit, native plants, and orchids. I give
+Claude my own experience and authoritative sources, and it searches,
+retrieves, and builds the content under my direction. Claude helped me
+put the site up quickly. I am iterating on the design slowly, and I
+learned to host it on Cloudflare.
