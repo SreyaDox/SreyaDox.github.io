@@ -51,8 +51,8 @@ deterministic and agentic architectures
 extends it into an enterprise architecture built on semantic markup,
 knowledge graphs, and validation.
 
-Timlines of SCORM, DITA and relevance to AI Agents
-----------------------------------------
+Timelines of SCORM, DITA and relevance to AI Agents
+---------------------------------------------------
 
 `SCORM 1.0 <https://scorm.com/scorm-explained/business-of-scorm/scorm-versions/>`_
 was published in 2000 by Advanced Distributed Learning, a US Department
